@@ -10,10 +10,10 @@
 
 <div align="center">
 
-![C++](https://img.shields.io/badge/C%2B%2B-071a3d?style=for-the-badge&logo=cplusplus&logoColor=76c7ff)
-![JavaScript](https://img.shields.io/badge/JavaScript-071a3d?style=for-the-badge&logo=javascript&logoColor=ffe082)
-![Python](https://img.shields.io/badge/Python-071a3d?style=for-the-badge&logo=python&logoColor=90caf9)
-![GitHub](https://img.shields.io/badge/GitHub-071a3d?style=for-the-badge&logo=github&logoColor=ffffff)
+<a href="#"><img src="https://img.shields.io/badge/C%2B%2B-071a3d?style=for-the-badge&logo=cplusplus&logoColor=76c7ff" alt="C++"></a>
+<a href="#"><img src="https://img.shields.io/badge/JavaScript-071a3d?style=for-the-badge&logo=javascript&logoColor=ffe082" alt="JavaScript"></a>
+<a href="#"><img src="https://img.shields.io/badge/Python-071a3d?style=for-the-badge&logo=python&logoColor=90caf9" alt="Python"></a>
+<a href="#"><img src="https://img.shields.io/badge/GitHub-071a3d?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub"></a>
 
 </div>
 
