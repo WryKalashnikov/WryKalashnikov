@@ -10,10 +10,10 @@
 
 <div align="center">
 
-<a href="#"><img src="https://img.shields.io/badge/C%2B%2B-071a3d?style=for-the-badge" alt="C++"></a>
-<a href="#"><img src="https://img.shields.io/badge/JavaScript-071a3d?style=for-the-badge" alt="JavaScript"></a>
-<a href="#"><img src="https://img.shields.io/badge/Python-071a3d?style=for-the-badge&logo=python&logoColor=90caf9" alt="Python"></a>
-<a href="#"><img src="https://img.shields.io/badge/GitHub-071a3d?style=for-the-badge" alt="GitHub"></a>
+<a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-071a3d?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=76c7ff" alt="C++"></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-071a3d?style=for-the-badge&amp;logo=javascript&amp;logoColor=ffe082" alt="JavaScript"></a>
+<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-071a3d?style=for-the-badge&amp;logo=python&amp;logoColor=90caf9" alt="Python"></a>
+<a href="https://github.com/WryKalashnikov"><img src="https://img.shields.io/badge/GitHub-071a3d?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" alt="GitHub"></a>
 
 </div>
 
